@@ -1,0 +1,31 @@
+@font-face {
+    font-family: 'Neo Tech Alt';
+    src: url('../fonts/NeoTechAlt.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Neo Tech Alt Medium';
+    src: url('../fonts/NeoTechAlt-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Neo Tech Alt Light';
+    src: url('../fonts/NeoTechAlt-Light.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Hana';
+    src: url('../Hana.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
